@@ -1,0 +1,4 @@
+mqtt_messages.db
+*.db
+*.db-shm
+*.db-wal

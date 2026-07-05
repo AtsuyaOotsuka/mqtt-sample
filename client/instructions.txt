@@ -1,0 +1,15 @@
+# 概要
+
+/Volumes/vol_cs/project/AtsuyaOotsuka/mqtt/server/instructions.txt
+
+の相方となる端末エミュレータを作る
+こちらもGoで作る
+
+# 機能
+
+パブリッシャーの機能
+サーバ側のサブスクライバーに対して、ランダムな値と、現在のON/OFFの状態を送る
+
+サブスクライアバーの機能
+サーバ側のパブリッシャーから届く、ON/OFFの状態をsqlite で保持する。
+
